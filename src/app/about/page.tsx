@@ -31,13 +31,15 @@ export default function AboutPage() {
           </p>
           <p>
             Ledgerio was built from the ground up around Indian GST — correct CGST/SGST/IGST
-            handling, e-Invoicing, HSN-wise reporting — and paired with the kind of AI-assisted
-            workflows that let a two-person business run its books without hiring a full-time
-            accountant on day one.
+            handling, GSTR-ready reports, HSN-wise tracking — and paired with an AI copilot that
+            lets a two-person business run its books without hiring a full-time accountant on
+            day one.
           </p>
           <p>
-            Today, thousands of businesses — from single-location retailers to multi-warehouse
-            distributors — run their invoicing, inventory, and reporting on Ledgerio.
+            We&apos;re a small, early-stage team, built and run by Verma Consultancy Services. We&apos;d
+            rather be upfront about that than oversell where we are — some advanced compliance
+            features (like e-Invoicing) are still in beta, and we&apos;re building quickly toward
+            the workflows Indian businesses and their CAs actually need.
           </p>
         </div>
       </section>

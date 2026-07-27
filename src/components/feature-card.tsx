@@ -22,6 +22,18 @@ export function FeatureCard({ feature, index = 0 }: { feature: Feature; index?: 
       <p className="text-sm text-ink-muted dark:text-ink-muted-dark leading-relaxed">
         {feature.description}
       </p>
+      {feature.points && feature.points.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          {feature.points.map((point) => (
+            <span
+              key={point}
+              className="text-xs bg-black/[0.03] dark:bg-white/5 border border-surface-border dark:border-surface-border-dark text-ink-muted dark:text-ink-muted-dark px-2.5 py-1 rounded-full"
+            >
+              {point}
+            </span>
+          ))}
+        </div>
+      )}
     </motion.div>
   );
 }

@@ -16,10 +16,11 @@ export type NavLink = { label: string; href: string };
 
 export const NAV_LINKS: NavLink[] = [
   { label: "Features", href: "/features" },
+  { label: "Industries", href: "/industries" },
   { label: "GST Billing", href: "/gst-billing" },
   { label: "Inventory", href: "/inventory" },
-  { label: "Reports", href: "/reports" },
   { label: "AI Accounting", href: "/ai-accounting" },
+  { label: "Compare", href: "/compare" },
   { label: "Pricing", href: "/pricing" },
 ];
 
@@ -28,10 +29,13 @@ export const FOOTER_LINKS: { heading: string; links: NavLink[] }[] = [
     heading: "Product",
     links: [
       { label: "Features", href: "/features" },
+      { label: "Industries", href: "/industries" },
       { label: "GST Billing", href: "/gst-billing" },
       { label: "Inventory", href: "/inventory" },
       { label: "Reports", href: "/reports" },
       { label: "AI Accounting", href: "/ai-accounting" },
+      { label: "Security", href: "/security" },
+      { label: "Compare", href: "/compare" },
       { label: "Pricing", href: "/pricing" },
     ],
   },

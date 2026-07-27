@@ -8,12 +8,17 @@ import { TestimonialCard } from "@/components/testimonial-card";
 import { FaqAccordion } from "@/components/faq-accordion";
 import { CtaBanner } from "@/components/cta-banner";
 import { AnimatedStats } from "@/components/animated-stat";
+import { ComplianceBadges } from "@/components/compliance-badges";
+import { HowItWorks } from "@/components/how-it-works";
 import {
   CORE_FEATURES,
   PRICING_TIERS,
   TESTIMONIALS,
   FAQS,
   STATS,
+  COMPLIANCE_BADGES,
+  INDUSTRIES,
+  HOW_IT_WORKS_STEPS,
 } from "@/content/data";
 
 export const metadata: Metadata = {
@@ -32,6 +37,10 @@ export default function HomePage() {
         <TrustedCompanies />
       </section>
 
+      <section className="container-page pb-16">
+        <ComplianceBadges badges={COMPLIANCE_BADGES} />
+      </section>
+
       <section className="container-page py-20 md:py-28">
         <AnimatedStats stats={STATS} />
       </section>
@@ -46,6 +55,26 @@ export default function HomePage() {
           {CORE_FEATURES.map((feature, i) => (
             <FeatureCard key={feature.title} feature={feature} index={i} />
           ))}
+        </div>
+      </section>
+
+      <section className="container-page py-20 md:py-28 border-t border-surface-border dark:border-surface-border-dark">
+        <SectionHeader
+          eyebrow="Industries"
+          title="Built for every kind of business"
+          description="Wherever you're invoicing, tracking expenses, or filing GST — Ledgerio fits the workflow."
+        />
+        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {INDUSTRIES.map((feature, i) => (
+            <FeatureCard key={feature.title} feature={feature} index={i} />
+          ))}
+        </div>
+      </section>
+
+      <section className="container-page py-20 md:py-28">
+        <SectionHeader eyebrow="Onboarding" title="Get started in three steps" />
+        <div className="mt-16 max-w-4xl mx-auto">
+          <HowItWorks steps={HOW_IT_WORKS_STEPS} />
         </div>
       </section>
 
