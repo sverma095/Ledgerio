@@ -83,9 +83,9 @@ export default function HomePage() {
           <SectionHeader
             eyebrow="Pricing"
             title="Simple, transparent pricing"
-            description="Start free-to-try on Starter, scale up when your business needs more."
+            description="Start free, upgrade as your team and compliance needs grow."
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
             {PRICING_TIERS.map((tier, i) => (
               <PricingCard key={tier.name} tier={tier} index={i} />
             ))}

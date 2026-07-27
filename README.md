@@ -1,5 +1,15 @@
 # Ledgerio Marketing Site
 
+## Pricing correction
+
+The pricing shown on this site now matches what's actually live on bizkhata.app's own
+marketing pages (confirmed against the real `MarketingPages.tsx` source, unchanged since first
+read): **Free (₹0 forever) → Starter (₹999/mo) → Professional (₹2,499/mo, most popular) →
+Enterprise (₹4,999/mo)** — replacing an earlier annual/lifetime structure that didn't match the
+real product. Updated in `src/content/data.ts`, with the pricing grids on the home page and
+`/pricing` widened from 3 to 4 columns to fit the new Free tier, and a new FAQ entry added for
+"Do you offer a free plan?".
+
 ## Deploying to Cloudflare (Workers, via GitHub)
 
 This project deploys to **Cloudflare Workers** using the official

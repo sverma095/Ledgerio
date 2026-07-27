@@ -226,46 +226,59 @@ export type PricingTier = {
 
 export const PRICING_TIERS: PricingTier[] = [
   {
-    name: "Starter",
-    price: "₹999",
-    period: "/year",
-    description: "For freelancers and small businesses just getting started with GST billing.",
+    name: "Free",
+    price: "₹0",
+    period: "forever",
+    description: "For solo use — try Ledgerio with no commitment.",
     features: [
-      "Unlimited GST invoices",
       "1 user",
-      "Basic inventory tracking",
-      "Standard reports",
-      "Email support",
+      "Invoicing",
+      "Basic reports",
+      "GST calculation",
     ],
     ctaLabel: "Get Started",
   },
   {
-    name: "Pro",
-    price: "₹3,999",
-    period: "one-time / lifetime",
-    description: "For growing businesses that need multi-user access and deeper insight.",
+    name: "Starter",
+    price: "₹999",
+    period: "/month",
+    description: "For small businesses ready to bill, track, and reconcile properly.",
     features: [
-      "Everything in Starter",
-      "Up to 10 users",
-      "Multi-warehouse inventory",
-      "AI Accounting Copilot",
+      "3 users",
+      "All Free features",
+      "Expense & Bills",
+      "GSTR reports",
       "Bank reconciliation",
-      "Priority support",
+    ],
+    ctaLabel: "Start Free Trial",
+  },
+  {
+    name: "Professional",
+    price: "₹2,499",
+    period: "/month",
+    description: "For growing teams that need TDS, automation, and deeper reporting.",
+    features: [
+      "10 users",
+      "All Starter features",
+      "TDS management",
+      "Workflow automation",
+      "Advanced reports",
     ],
     highlighted: true,
-    ctaLabel: "Get Started",
+    ctaLabel: "Start Free Trial",
   },
   {
     name: "Enterprise",
-    price: "Custom",
-    period: "",
-    description: "For larger teams with custom roles, volume, and support requirements.",
+    price: "₹4,999",
+    period: "/month",
+    description: "For larger teams that need scale, support, and a dedicated CA.",
     features: [
-      "Everything in Pro",
-      "Unlimited users",
-      "Custom roles & permissions",
-      "Dedicated onboarding",
-      "SLA-backed support",
+      "50 users",
+      "All Professional features",
+      "Priority support",
+      "Custom domain",
+      "API access",
+      "Dedicated CA support",
     ],
     ctaLabel: "Contact Sales",
   },
@@ -305,6 +318,11 @@ export const TESTIMONIALS: Testimonial[] = [
 export type FAQ = { question: string; answer: string };
 
 export const FAQS: FAQ[] = [
+  {
+    question: "Do you offer a free plan?",
+    answer:
+      "Yes — the Free plan covers a single user with invoicing, basic reports, and GST calculation, at no cost, for as long as you use it. Paid plans add more seats, bank reconciliation, TDS management, and automation as your business grows.",
+  },
   {
     question: "Is Ledgerio compliant with the latest GST rules?",
     answer:
