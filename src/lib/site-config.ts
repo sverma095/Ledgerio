@@ -4,9 +4,9 @@ export const SITE = {
   description:
     "Modern accounting software for Indian businesses. GST billing, invoicing, inventory, banking, expenses and AI-powered accounting in one platform.",
   url: "https://ledgerio.in",
-  appUrl: "https://bizkhata.app",
-  signupUrl: "https://bizkhata.app/signup",
-  loginUrl: "https://bizkhata.app/login",
+  appUrl: "https://ledgerio.in",
+  signupUrl: "https://ledgerio.in/signup",
+  loginUrl: "https://ledgerio.in/login",
   supportEmail: "support@ledgerio.in",
   ogImage: "/og-image.png",
   twitterHandle: "@ledgerio",

@@ -22,7 +22,7 @@ export function ProductScreenshot() {
           <span className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
           <span className="w-2.5 h-2.5 rounded-full bg-green-400" />
           <span className="ml-4 text-xs text-ink-muted dark:text-ink-muted-dark font-mono">
-            bizkhata.app/dashboard
+            ledgerio.in/dashboard
           </span>
         </div>
 
