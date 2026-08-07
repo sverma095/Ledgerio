@@ -7,7 +7,10 @@ import type { Stat } from "@/content/data";
 function AnimatedNumber({ value }: { value: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-40px" });
-  const [display, setDisplay] = useState("0");
+  // Default to the real target value (not "0") so the correct number is
+  // always what's server-rendered and what shows if JS never hydrates.
+  // The count-up below is a progressive-enhancement animation on top of it.
+  const [display, setDisplay] = useState(value);
 
   // Extract a leading numeric portion so values like "12,000+" or "₹840Cr+"
   // or "99.95%" all animate their numeric part while keeping prefixes/suffixes.
